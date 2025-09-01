@@ -1,0 +1,86 @@
+body{
+    background-color: lightgrey;
+    font-size: 12px;
+}
+
+/* #personal_info > h1~p {
+background-color: aqua;
+} */
+
+#personal_info > h1 {
+    background-color:darkslategray;
+    color: white;
+
+}
+
+#personal_info {
+    text-decoration: underline;
+    
+}
+
+.Email{
+    text-decoration: none;
+}
+
+.my_background{
+    text-transform: uppercase;
+
+}
+.my_background >  .list_2{
+    text-decoration: line-through;
+
+}
+
+.Heading_1{
+    text-align: center;
+    /* background-color: rgb(61, 6, 6); */
+}
+.para_1{
+    text-align: justify;
+letter-spacing: 0.0em;
+/* text-decoration: overline; */
+}
+.My_para{
+    font-weight: bold;
+word-spacing: 0.5em;
+line-height: 1.4em;
+}
+.Education > h2{
+    background-color:darkslategray;
+    color: white;
+}
+.Objectives> h2{
+ background-color:darkslategray;
+    color: white;
+}.Skills > h2 {
+background-color:darkslategray;
+    color: white;
+}
+.section > h2 {
+background-color:darkslategray;
+    color: white;
+}
+.lang > h2 {
+background-color:darkslategray;
+    color: white;
+}
+
+.list{
+    text-transform: capitalize;
+}
+@font-face {
+    font-family: "Montserrat-Light";
+    src: url("Montserrat/static/Montserrat-Light.ttf") format("truetype");
+    font-weight: bold;
+    font-style: normal;
+}
+.para_1{
+    font-family:"Montserrat-Light" ;
+}
+.section > h2 + ul{
+    text-transform: lowercase;
+   text-transform: none;
+}
+.lang{
+    font-size: xx-small;
+}
